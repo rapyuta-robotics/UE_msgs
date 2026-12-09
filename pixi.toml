@@ -5,7 +5,8 @@ license = "LicenseRef-Proprietary"
 publish = true
 
 [package.build]
-backend = { name = "pixi-build-ros", version = "*" }
+# Version is pinned once in the workspace root; see [workspace.dependencies].
+backend = { name = "pixi-build-ros", workspace = true }
 
 [package.build.config]
 distro = "noetic"
