@@ -5,6 +5,7 @@ project(ue_msgs)
 find_package(catkin REQUIRED COMPONENTS
   std_msgs
   geometry_msgs
+  message_runtime
   message_generation
 )
 
